@@ -1,0 +1,1 @@
+Insales docs: https://www.insales.ru/collection/doc-rabota-s-api-i-prilozheniya/product/kak-integrirovatsya-s-insales#top2
